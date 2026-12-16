@@ -11,6 +11,9 @@ SITE_URL = "https://dvrealtyslc.com"
 GA_MEASUREMENT_ID = "GTM-NFPKPZ6C"
 BROKERAGE = "KW Utah Realtors Keller Williams"
 LUXURY = "KW Utah Realtors Luxury"
+# Brokerage logo shown in the footer's "Brokered by" band. The footer is dark, so use a
+# white or light version (transparent PNG or SVG). Leave empty to show the name only.
+BROKERAGE_LOGO = ""
 
 # Short fingerprint of a file, added to its URL so browsers fetch the new copy
 # whenever it changes (instead of reusing an old saved one).
@@ -155,6 +158,12 @@ def footer():
       </div>
     </div>
     <div class="footer-big" aria-hidden="true">Danielle Vaughns</div>
+    <div class="footer-brokerage">
+      <span class="footer-brokerage__label">Brokered by</span>
+      {f'<img class="footer-brokerage__logo" src="{BROKERAGE_LOGO}" alt="{BROKERAGE}" loading="lazy">' if BROKERAGE_LOGO else ""}
+      <strong class="footer-brokerage__name">{BROKERAGE}</strong>
+      <span class="footer-brokerage__sub">{LUXURY}</span>
+    </div>
     <div class="footer-bottom">
       <span>© <span data-year>2026</span> DV Realty · Danielle Vaughns, Licensed Utah REALTOR®. Brokered by {BROKERAGE} · {LUXURY}. All rights reserved.</span>
       <span class="eho">{EHO} Equal Housing Opportunity</span>
