@@ -157,7 +157,6 @@ def footer():
         </ul>
       </div>
     </div>
-    <div class="footer-big" aria-hidden="true">Danielle Vaughns</div>
     <div class="footer-brokerage">
       <span class="footer-brokerage__label">Brokered by</span>
       {f'<span class="footer-brokerage__plate"><img class="footer-brokerage__logo" src="{BROKERAGE_LOGO}" alt="{BROKERAGE}" width="364" height="160" loading="lazy"></span>' if BROKERAGE_LOGO else ""}
