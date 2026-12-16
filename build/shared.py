@@ -11,9 +11,9 @@ SITE_URL = "https://dvrealtyslc.com"
 GA_MEASUREMENT_ID = "GTM-NFPKPZ6C"
 BROKERAGE = "KW Utah Realtors Keller Williams"
 LUXURY = "KW Utah Realtors Luxury"
-# Brokerage logo shown in the footer's "Brokered by" band. The footer is dark, so use a
-# white or light version (transparent PNG or SVG). Leave empty to show the name only.
-BROKERAGE_LOGO = ""
+# Official brokerage logo shown in the footer's "Brokered by" band, unaltered, on a white
+# panel so its brand colors stay legible on the dark footer. Leave empty to show the name only.
+BROKERAGE_LOGO = "assets/img/kw-utah-brokerage.png"
 
 # Short fingerprint of a file, added to its URL so browsers fetch the new copy
 # whenever it changes (instead of reusing an old saved one).
@@ -160,7 +160,7 @@ def footer():
     <div class="footer-big" aria-hidden="true">Danielle Vaughns</div>
     <div class="footer-brokerage">
       <span class="footer-brokerage__label">Brokered by</span>
-      {f'<img class="footer-brokerage__logo" src="{BROKERAGE_LOGO}" alt="{BROKERAGE}" loading="lazy">' if BROKERAGE_LOGO else ""}
+      {f'<span class="footer-brokerage__plate"><img class="footer-brokerage__logo" src="{BROKERAGE_LOGO}" alt="{BROKERAGE}" width="364" height="160" loading="lazy"></span>' if BROKERAGE_LOGO else ""}
       <strong class="footer-brokerage__name">{BROKERAGE}</strong>
       <span class="footer-brokerage__sub">{LUXURY}</span>
     </div>
